@@ -17,7 +17,7 @@ jobs:
       manifestFile: ${{ matrix.branch.manifestFile }}
       dockerFile: Dockerfile
       name: ${{ matrix.branch.name }}
-      harborUser: robot$kigawa-net
+      harborUser: robot$forgejo-ci
       dir: ${{ matrix.branch.dockerDir }}
     steps:
       # checkout
