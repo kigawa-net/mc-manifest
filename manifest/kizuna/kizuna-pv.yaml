@@ -10,12 +10,12 @@ spec:
   capacity:
     storage: 64Gi
   csi:
-    driver: rook-ceph.cephfs.csi.ceph.com
+    driver: kigawa-system-rook-ceph.cephfs.csi.ceph.com
     nodeStageSecretRef:
       name: rook-csi-cephfs-node-user
-      namespace: rook-ceph
+      namespace: kigawa-system-rook-ceph
     volumeAttributes:
-      "clusterID": "rook-ceph"
+      "clusterID": "kigawa-system-rook-ceph"
       "fsName": "rook-cephfs"
       "staticVolume": "true"
       "rootPath": "/org/kigawa-net/kizuna"
